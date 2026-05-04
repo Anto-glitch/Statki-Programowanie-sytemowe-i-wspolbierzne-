@@ -1,3 +1,4 @@
+STATKI - PROGRAMOWANIE SYSTEMOWE I WSPOLBIERZNE
 1. KONCEPCJA REALIZACJI PROBLEMU
    Program jest rozwiązaniem problemu synchronizacji dostępu do ograniczonych
    zasobów w środowisku wielowątkowym. Symuluje działanie portu morskiego,
